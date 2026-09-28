@@ -1,0 +1,25 @@
+{
+  "name": "projectkikkelompokcepet",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrakha897-source/project-KIK-kelompok-adam-jelek.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mrakha897-source/project-KIK-kelompok-adam-jelek/issues"
+  },
+  "homepage": "https://github.com/mrakha897-source/project-KIK-kelompok-adam-jelek#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
