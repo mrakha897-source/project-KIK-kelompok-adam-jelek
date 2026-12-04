@@ -1,1 +1,21 @@
- @import "tailwindcss"; 
+ @import "tailwindcss";
+
+/* Warna dari desain Figma -> otomatis jadi class: bg-bg, bg-mint, text-neon, dst. */
+@theme {
+  --color-bg: #171519;
+  --color-frame: #050505;
+  --color-kartu: #000000;
+  --color-thumb: #242424;
+  --color-garis: #2a2a2a;
+  --color-garis2: #313131;
+  --color-mint: #d9fff4;
+  --color-ungu: #321e48;
+  --color-neon: #38ffbd;
+  --color-tosca: #3cafa2;
+  --color-hutan: #1c4c4d;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* sembunyikan scrollbar baris "Kartu populer" */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }

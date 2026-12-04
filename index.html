@@ -1,48 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Codelt</title>
-    <link rel="stylesheet" href="src/output.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelompok KIK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="./src/output.css" rel="stylesheet">
 </head>
-<body class="bg-[#2a1a3b] text-white">
-    <div class="flex gap-5 mt-2 ml-2">
-        <h1 class="text-black bg-[#D9FFF4] w-20 h-10">LOGO</h1>
-        <input type="search" name="search" id="search" class="bg-[#D9FFF4] text-black border-none rounded-lg h-10 w-70" placeholder=" Search Here!">
-        <button class="rounded-lg bg-[#D9FFF4] text-black w-10 ml-370">S</button>
-        <button class="rounded-lg bg-[#D9FFF4] text-black w-10">A</button>
-    </div>
-    <div class="bg-[#43637E] mt-10 w-470 rounded-lg p-2 h-60 ml-2">
-        <p class="text-[#D9FFF4]">Miliaran Kode beserta Penjelasannya</p>
-        <h1 class="text-5xl font-bold">Welcome to Codelt!</h1>
-        <p>Codelt adalalah sebuah website yang menyediakan berbagai kode dan penjelasannya<br> untuk mempermudah para pemula dalam belajar sebuah bahasa.</p>
-        <button class="bg-[#D9FFF4] text-black px-4 py-2 rounded-lg mt-5 hover:bg-[#c4e4db]">Mulai Belajar</button>
-        <button class="bg-[#D9FFF4] text-black px-4 py-2 rounded-lg mt-5 hover:bg-[#c0e8d9] ml-2">Daftar Dulu</button>
-    </div>
-    <div class="flex">
-        <h1 class="text-2xl font-bold mt-2">Trending Codes</h1>
-        <button class="bg-[#D9FFF4] text-black px-4 py-2 rounded-full mt-2 hover:bg-[#c0e8d9] ml-400"></button>
-        <button class="bg-[#D9FFF4] text-black px-4 py-2 rounded-full mt-2 hover:bg-[#c0e8d9] ml-2">></button>
-    </div>
-    <div class="flex gap-5 mt-2 ml-2 text-black">
-        <div class="bg-white  w-100 h-60 rounded-lg p-2">
-            <div class="bg-gray-300 w-95 h-30 rounded-lg"></div>
-            <h1 class="text-xl font-bold">HTML</h1>
-            <p>HTML adalah bahasa markup standar untuk membuat halaman web dan aplikasi web.</p>
+
+<body class="bg-bg text-white min-h-screen p-4 md:p-8 font-sans">
+
+  <div class="relative max-w-[1376px] mx-auto bg-frame border border-garis rounded-3xl p-4 flex">
+
+    <aside id="sidebar" class="absolute left-4 top-4 bottom-4 z-20 lg:static overflow-hidden w-0"
+      aria-label="Menu samping">
+      <div class="w-[264px] h-full pr-4">
+        <div class="h-full bg-bg border border-garis rounded-[20px] p-4 flex flex-col gap-4">
+
+          <button id="btn-tutup"
+            class="w-14 h-14 shrink-0 bg-black border border-[#2d2d2d] rounded-[20px] grid place-items-center hover:border-neon transition"
+            aria-label="Tutup menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#38ffbd" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M4 5v10M10 5v10M16 5v10" />
+            </svg>
+          </button>
+
+          <nav class="flex flex-col gap-2">
+            <a href="#" data-nav
+              class="nav-item relative flex items-center gap-3 h-[42px] px-3 rounded-2xl border text-sm font-semibold text-neon bg-neon/12 border-transparent">
+              <span class="indikator absolute left-0 top-[9px] w-[3px] h-6 rounded-full bg-neon"></span>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#38ffbd" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 8l6-5 6 5v7H3z" />
+              </svg>
+              Home
+            </a>
+            <a href="#" data-nav
+              class="nav-item relative flex items-center gap-3 h-[42px] px-3 rounded-2xl border text-sm font-semibold text-neon bg-black border-garis2">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#38ffbd" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="9" r="6.5" />
+                <path d="M11.5 6.5l-1.5 3.5-3.5 1.5L8 8z" />
+              </svg>
+              Jelajahi / Eksplorasi
+            </a>
+            <a href="#" data-nav
+              class="nav-item relative flex items-center gap-3 h-[42px] px-3 rounded-2xl border text-sm font-semibold text-neon bg-black border-garis2">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#38ffbd" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 15S2.5 11 2.5 6.5A3.3 3.3 0 019 5.2a3.3 3.3 0 016.5 1.3C15.5 11 9 15 9 15z" />
+              </svg>
+              Favorit / Tersimpan
+            </a>23
+            <a href="#" data-nav
+              class="nav-item relative flex items-center gap-3 h-[42px] px-3 rounded-2xl border text-sm font-semibold text-neon bg-black border-garis2">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#38ffbd" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="9" r="6.5" />
+                <path d="M9 5.5V9l2.5 1.5" />
+              </svg>
+              Terakhir dilihat
+            </a>
+          </nav>
         </div>
-        <div class="bg-white  w-100 h-60 rounded-lg p-2">
-            <div class="bg-gray-300 w-95 h-30 rounded-lg"></div>
-            <h1 class="text-xl font-bold">CSS</h1>
-            <p>CSS adalah bahasa stylesheet yang digunakan untuk mendesain tampilan halaman web.</p>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col gap-4">
+
+
+      <header class="flex items-center gap-3 h-14">
+
+        <div class="w-14 h-14 shrink-0">
+          <button id="btn-buka" class="w-14 h-14 bg-mint rounded-[20px] grid place-items-center" aria-label="Buka menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#321e48" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M3 5h14M3 10h14M3 15h14" />
+            </svg>
+          </button>
         </div>
-        <div class="bg-white  w-100 h-60 rounded-lg p-2">
-            <div class="bg-gray-300 w-95 h-30 rounded-lg"></div>
-            <h1 class="text-xl font-bold">JavaScript</h1>
-            <p>JavaScript adalah bahasa pemrograman yang digunakan untuk membuat halaman web menjadi interaktif.</p>
+
+        <label
+          class="flex-1 md:flex-none md:w-[480px] md:mx-auto h-14 bg-mint rounded-2xl flex items-center gap-2.5 px-4">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#321e48" stroke-width="2"
+            stroke-linecap="round">
+            <circle cx="8" cy="8" r="5.5" />
+            <path d="M12.5 12.5L16 16" />
+          </svg>
+          <input id="search" type="text" placeholder="Cari kartu, kategori, atau topik"
+            class="w-full bg-transparent outline-none text-sm text-ungu placeholder:text-ungu">
+        </label>
+
+        <div class="hidden sm:flex gap-3">
+          <button class="w-14 h-14 bg-mint rounded-[20px] grid place-items-center" aria-label="Filter">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#321e48" stroke-width="2"
+              stroke-linecap="round">
+              <path d="M3 6h14M3 14h14" />
+              <circle cx="7" cy="6" r="2" fill="#d9fff4" />
+              <circle cx="13" cy="14" r="2" fill="#d9fff4" />
+            </svg>
+          </button>
+          <button class="w-14 h-14 bg-mint rounded-[20px] grid place-items-center" aria-label="Profil">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#321e48" stroke-width="2"
+              stroke-linecap="round">
+              <circle cx="10" cy="6" r="3.5" />
+              <path d="M3.5 17c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex flex-col gap-4">
+
+        <section class="bg-tosca rounded-3xl p-6 flex flex-col gap-3">
+          <div class="flex flex-col gap-2">
+            <p class="text-sm font-semibold text-hutan">Welcome to Codelt</p>
+            <h1 class="text-2xl md:text-[32px] leading-tight font-bold text-hutan">Eksplorasi berbagai hal dalam dunia
+              programming</h1>
+            <p class="text-[15px] text-[#212121]">Layout ini dioptimalkan agar konten utama terlihat dengan cepat tanpa
+              scroll berlebihan.</p>
+          </div>
+          <div class="flex flex-wrap gap-3 mt-1">
+            <span class="bg-hutan text-[#faf5ff] text-[13px] font-semibold rounded-full px-3 py-2">Grid 3 kolom</span>
+            <span class="bg-hutan text-[#faf5ff] text-[13px] font-semibold rounded-full px-3 py-2">Lebih sedikit
+              whitespace</span>
+            <span class="bg-hutan text-[#faf5ff] text-[13px] font-semibold rounded-full px-3 py-2">Siap untuk viewport
+              laptop</span>
+          </div>
+        </section>
+
+
+        <section class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xl font-bold text-neon">Kartu populer</h2>
+            <div class="flex gap-2">
+              <button id="prev" class="w-9 h-9 bg-mint rounded-full grid place-items-center" aria-label="Sebelumnya">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#321e48" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 3L5 8l5 5" />
+                </svg>
+              </button>
+              <button id="next" class="w-9 h-9 bg-mint rounded-full grid place-items-center" aria-label="Berikutnya">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#321e48" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 3l5 5-5 5" />
+                </svg>
+              </button>
             </div>
-        </div>
+          </div>
+          <div id="populer" class="flex gap-4 overflow-x-auto snap-x no-scrollbar scroll-smooth"></div>
+        </section>
+
+        <section class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xl font-bold text-neon">Semua kartu</h2>
+            <span id="jumlah" class="text-[13px] text-mint"></span>
+          </div>
+          <div id="grid" class="grid gap-4 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3"></div>
+          <p id="kosong" class="hidden text-center text-mint py-10">Kartu tidak ditemukan.</p>
+        </section>
+
+      </main>
     </div>
+  </div>
+
+  <script src="main.js"></script>
 </body>
+
 </html>
